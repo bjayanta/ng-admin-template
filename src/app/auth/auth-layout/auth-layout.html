@@ -1,0 +1,19 @@
+<div class="auth-wrapper">
+    <mat-card class="auth-card">
+        <figure class="auth-logo">
+            <img src="images/logo.png" width="256" height="256" alt="Company Logo">
+            <figcaption>
+                <h1>Company Name</h1>
+                <p>Company description</p>
+            </figcaption>
+        </figure>
+
+        <!-- Auth pages (login/register) will render here -->
+        <router-outlet></router-outlet>
+
+        <nav>
+            <a routerLink="register">Register</a>
+            <a routerLink="forgot-password">Forgot Password</a>
+        </nav>
+    </mat-card>
+</div>
